@@ -1,0 +1,6 @@
+{
+  "name": "Happy New Year",
+  "description": "A minimal, interactive New Year greeting card with twinkling stars, celebratory fireworks, and personal family messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
