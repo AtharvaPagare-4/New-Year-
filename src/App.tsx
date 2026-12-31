@@ -186,7 +186,7 @@ export default function App() {
       {/* Three personal family message cards */}
       <section
         aria-label="New Year messages for family"
-        className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-10 sm:px-8 sm:pb-12 lg:px-10 lg:pb-14"
+        className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-8 sm:px-8 sm:pb-10 lg:px-10"
       >
         <div className="grid grid-cols-1 items-stretch gap-5 md:grid-cols-3 lg:gap-7">
           {FAMILY_MESSAGES.map((member, index) => (
@@ -199,6 +199,15 @@ export default function App() {
           ))}
         </div>
       </section>
+
+      <footer className="relative z-10 px-6 pb-8 text-center sm:pb-10">
+        <p
+          className="text-xs tracking-[0.22em] text-amber-100/55"
+          style={{ fontFamily: 'var(--font-serif-display)' }}
+        >
+          From Atharva
+        </p>
+      </footer>
     </div>
   );
 }
