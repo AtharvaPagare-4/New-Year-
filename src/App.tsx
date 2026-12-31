@@ -129,15 +129,23 @@ export default function App() {
           }}
         />
 
-        <h1
-          className="heading-glow animate-fade-up relative max-w-5xl text-balance font-normal uppercase tracking-[0.18em] sm:tracking-[0.22em]"
-          style={{
-            fontSize: 'clamp(2.35rem, 6.4vw, 5.75rem)',
-            lineHeight: 1.12,
-          }}
-        >
-          HAPPY NEW YEAR
-        </h1>
+        <div className="animate-fade-up relative flex flex-col items-center">
+          <span
+            className="mb-3 text-base font-normal tracking-[0.42em] text-amber-200/75 tabular-nums sm:mb-4 sm:text-xl"
+            style={{ fontFamily: 'var(--font-serif-display)' }}
+          >
+            2027
+          </span>
+          <h1
+            className="heading-glow max-w-5xl text-balance font-normal uppercase tracking-[0.18em] sm:tracking-[0.22em]"
+            style={{
+              fontSize: 'clamp(2.35rem, 6.4vw, 5.75rem)',
+              lineHeight: 1.12,
+            }}
+          >
+            HAPPY NEW YEAR
+          </h1>
+        </div>
 
         <div className="animate-fade-up relative mt-9 sm:mt-11" style={{ animationDelay: '120ms' }}>
           <button
